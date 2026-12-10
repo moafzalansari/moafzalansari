@@ -88,7 +88,7 @@ My portfolio website showcasing my background and projects.
 
 **Focus:** Portfolio · Web Development
 
-[![Visit Portfolio](https://img.shields.io/badge/Visit%20Website-0e75b6?style=for-the-badge&logo=googlechrome)](https://moafzalansari.github.io/MO-AFZAL/)
+[![Visit Portfolio](https://img.shields.io/badge/Visit%20Website-0e75b6?style=for-the-badge&logo=googlechrome)](https://moafzalansari.github.io/moafzal/)
 
 </td>
 </tr>
