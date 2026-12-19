@@ -1,4 +1,4 @@
-<p align="center">
+<div align="center">
    
 ![logo](https://github.com/moafzalansari/AfzalBanner/blob/main/Mo%20Afzal%20Ansari_%20Code%20Bigger.png)
   
