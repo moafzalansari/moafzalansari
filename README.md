@@ -1,7 +1,6 @@
-
 <div align="center">
 <p>بِسْمِ ٱللّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
-
+  
 ![logo](https://github.com/moafzalansari/AfzalBanner/blob/main/Mo%20Afzal%20Ansari_%20Code%20Bigger.png)
   
   # 👋 Hey, I'm Afzal Ansari
