@@ -1,5 +1,8 @@
-
-   # 👋 Hey, I'm Afzal Ansari
+<p align="center">
+   
+![logo](https://github.com/moafzalansari/AfzalBanner/blob/main/Mo%20Afzal%20Ansari_%20Code%20Bigger.png)
+  
+# 👋 Hey, I'm Afzal Ansari
 
 ### 🎓 B.Tech CSE Student | 📊 Data Analytics Enthusiast | 💻 Developer
 
